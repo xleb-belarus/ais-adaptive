@@ -1,0 +1,23 @@
+# секреты
+.env
+.env.local
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# логи и временные файлы
+*.log
+ais_server.log
+test_server.out
+test_server.err
+
+# vercel
+.vercel
+
+# служебное локальное
+reports_img/

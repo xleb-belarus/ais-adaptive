@@ -1,0 +1,13 @@
+.env
+.env.example
+ais_server.log
+*.log
+__pycache__/
+*.py[cod]
+test_acceptance.py
+test_full_system.py
+tray_launcher.pyw
+share_internet.py
+start.bat
+share.bat
+README.md

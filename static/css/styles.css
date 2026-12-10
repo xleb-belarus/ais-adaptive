@@ -1,0 +1,186 @@
+/* ==========================================================================
+   СТИЛИ АИС АДАПТИВНОГО ОБУЧЕНИЯ (БГУИР)
+   ========================================================================== */
+
+:root {
+  --primary-color: #1e3a8a;
+  --primary-hover: #172554;
+  --secondary-color: #3b82f6;
+  --accent-color: #f59e0b;
+  --bg-gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1e293b;
+  background-color: #f8fafc !important;
+  min-height: 100vh;
+}
+
+.max-w-500 { max-width: 500px; }
+.max-w-600 { max-width: 600px; }
+.max-w-700 { max-width: 700px; }
+.max-w-800 { max-width: 800px; }
+.text-xs { font-size: 0.75rem; }
+.fs-8 { font-size: 0.75rem; }
+
+/* Навбар */
+.navbar {
+  background: var(--bg-gradient) !important;
+}
+
+.navbar-brand {
+  letter-spacing: -0.02em;
+}
+
+/* Hero-карточка приветствия (Рисунок 4.1) */
+.hero-card {
+  background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Карточки преимуществ */
+.feature-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08) !important;
+}
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+}
+
+/* Карточки курсов */
+.course-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #e2e8f0;
+}
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px -3px rgba(30, 58, 138, 0.08) !important;
+}
+
+.course-badge-level {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.level-1 { background-color: #e0f2fe; color: #0369a1; }
+.level-2 { background-color: #fef3c7; color: #b45309; }
+.level-3 { background-color: #dcfce7; color: #15803d; }
+
+/* Прогресс-бар */
+.progress {
+  height: 10px;
+  border-radius: 6px;
+  background-color: #e2e8f0;
+}
+
+/* Вопросы тестирования */
+.question-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.option-label {
+  display: block;
+  padding: 12px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.option-label:hover {
+  background-color: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+input[type="radio"]:checked + .option-label {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+  color: #1e40af;
+  font-weight: 600;
+}
+
+/* Таблицы */
+.table th {
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* ==============================================================================
+   ЛИЧНЫЙ КАБИНЕТ: GitHub-подобный heatmap активности и матрица навыков
+   ============================================================================== */
+.heatmap-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(7, 12px);
+  grid-auto-columns: 12px;
+  gap: 3px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.hm-cell {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: #e2e8f0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.hm-cell.hm-empty { background: transparent; }
+.hm-cell.l0 { background: #e2e8f0; }
+.hm-cell.l1 { background: #bbf7d0; }
+.hm-cell.l2 { background: #4ade80; }
+.hm-cell.l3 { background: #16a34a; }
+.hm-cell.l4 { background: #14532d; }
+
+.heatmap-legend .hm-cell { margin: 0 1px; }
+
+.skill-card-progress {
+  height: 8px;
+}
+
+.order-item-line {
+  border-bottom: 1px dashed #e2e8f0;
+  padding: 4px 0;
+}
+
+.order-item-line:last-child {
+  border-bottom: 0;
+}
+
